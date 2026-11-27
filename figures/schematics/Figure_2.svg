@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1027" viewBox="0 0 1800 1027">
+<rect x="0" y="0" width="1800" height="1027" fill="#FFFFFF"/>
+<text x="425.8" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Input</text>
+<text x="817.2" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Processing</text>
+<text x="1208.8" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Quality control</text>
+<text x="1600.2" y="56.0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Used in this study</text>
+<rect x="24.0" y="90.0" width="210.0" height="249.6" rx="12" ry="12" fill="#E5F4EE" stroke="#009E73" stroke-width="2"/>
+<text x="42.0" y="221.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">Microarrays</text>
+<rect x="250.0" y="90.0" width="351.5" height="249.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="268.0" y="126.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE149507: 18 tumor</text>
+<text x="268.0" y="155.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">and adjacent-lung pairs</text>
+<text x="268.0" y="184.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(HG-U133 Plus 2.0)</text>
+<text x="268.0" y="227.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE43346: 23 tumors,</text>
+<text x="268.0" y="256.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">NCI-H209, DMS53, SAEC</text>
+<text x="268.0" y="285.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">and 42 normal tissues</text>
+<text x="268.0" y="314.7" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(HG-U133 Plus 2.0)</text>
+<polyline points="605.5,214.8 620.5,214.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="637.5,214.8 619.5,206.8 619.5,222.8" fill="#4D4D4D"/>
+<rect x="641.5" y="90.0" width="351.5" height="249.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="659.5" y="141.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE149507: RMA with the</text>
+<text x="659.5" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Brainarray Entrez-gene</text>
+<text x="659.5" y="199.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">CDF, by the depositors</text>
+<text x="659.5" y="242.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE43346: MAS5</text>
+<text x="659.5" y="271.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">signals clipped at 1, log2,</text>
+<text x="659.5" y="300.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">one probe set per gene</text>
+<polyline points="997.0,214.8 1012.0,214.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1029.0,214.8 1011.0,206.8 1011.0,222.8" fill="#4D4D4D"/>
+<rect x="1033.0" y="90.0" width="351.5" height="249.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1051.0" y="141.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Profile matches label; sex</text>
+<text x="1051.0" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">genes match recorded</text>
+<text x="1051.0" y="199.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">sex; pairs match</text>
+<text x="1051.0" y="242.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Pair 08 excluded; pair 06</text>
+<text x="1051.0" y="271.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">kept and removed in a</text>
+<text x="1051.0" y="300.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">sensitivity analysis</text>
+<polyline points="1388.5,214.8 1403.5,214.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1420.5,214.8 1402.5,206.8 1402.5,222.8" fill="#4D4D4D"/>
+<rect x="1424.5" y="90.0" width="351.5" height="249.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1442.5" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE149507:</text>
+<text x="1442.5" y="199.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">17 pairs (discovery)</text>
+<text x="1442.5" y="242.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE43346: 23 tumors, 2 SCLC</text>
+<text x="1442.5" y="271.2" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">lines, SAEC, 42 normal tissues</text>
+<rect x="24.0" y="373.6" width="210.0" height="220.6" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="42.0" y="473.9" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">Bulk RNA</text>
+<text x="42.0" y="507.9" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">sequencing</text>
+<rect x="250.0" y="373.6" width="351.5" height="220.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="268.0" y="410.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE60052: 79 tumors and</text>
+<text x="268.0" y="439.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">7 normal lungs (FFPE;</text>
+<text x="268.0" y="468.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">DESeq-normalized)</text>
+<text x="268.0" y="511.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">George et al.:</text>
+<text x="268.0" y="540.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">81 tumors (fresh-frozen;</text>
+<text x="268.0" y="569.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">FPKM; cBioPortal)</text>
+<polyline points="605.5,483.8 620.5,483.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="637.5,483.8 619.5,475.8 619.5,491.8" fill="#4D4D4D"/>
+<rect x="641.5" y="373.6" width="351.5" height="220.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="659.5" y="453.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE60052: deposited</text>
+<text x="659.5" y="482.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">values used as log2(x + 1)</text>
+<text x="659.5" y="525.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">George et al.: log2(FPKM + 1)</text>
+<polyline points="997.0,483.8 1012.0,483.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1029.0,483.8 1011.0,475.8 1011.0,491.8" fill="#4D4D4D"/>
+<rect x="1033.0" y="373.6" width="351.5" height="220.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1051.0" y="424.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE60052: failed</text>
+<text x="1051.0" y="453.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">library 12A excluded;</text>
+<text x="1051.0" y="482.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">one sample per patient</text>
+<text x="1051.0" y="525.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">George et al.: not opened until</text>
+<text x="1051.0" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">the detection model was frozen</text>
+<polyline points="1388.5,483.8 1403.5,483.8" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1420.5,483.8 1402.5,475.8 1402.5,491.8" fill="#4D4D4D"/>
+<rect x="1424.5" y="373.6" width="351.5" height="220.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1442.5" y="439.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE60052: 77 tumors,</text>
+<text x="1442.5" y="468.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">7 normal lungs (6 pairs)</text>
+<text x="1442.5" y="511.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">George et al.: 81 tumors</text>
+<text x="1442.5" y="540.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(unseen cohort)</text>
+<rect x="24.0" y="628.1" width="210.0" height="191.6" rx="12" ry="12" fill="#FCF4E3" stroke="#E69F00" stroke-width="2"/>
+<text x="42.0" y="696.9" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">Single-cell</text>
+<text x="42.0" y="730.9" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">RNA</text>
+<text x="42.0" y="764.9" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">sequencing</text>
+<rect x="250.0" y="628.1" width="351.5" height="191.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="268.0" y="679.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Chan et al.: 147,137 cells</text>
+<text x="268.0" y="708.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(10x Genomics; raw counts)</text>
+<text x="268.0" y="751.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Tian et al.: 5,025 cells</text>
+<text x="268.0" y="780.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(STRT-seq)</text>
+<polyline points="605.5,723.9 620.5,723.9" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="637.5,723.9 619.5,715.9 619.5,731.9" fill="#4D4D4D"/>
+<rect x="641.5" y="628.1" width="351.5" height="191.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="659.5" y="664.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Cancer cells taken</text>
+<text x="659.5" y="693.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">from the authors' labels</text>
+<text x="659.5" y="736.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Pseudo-bulk: counts summed</text>
+<text x="659.5" y="765.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">per sample and cell group,</text>
+<text x="659.5" y="794.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">scaled to CPM, log2(CPM + 1)</text>
+<polyline points="997.0,723.9 1012.0,723.9" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1029.0,723.9 1011.0,715.9 1011.0,731.9" fill="#4D4D4D"/>
+<rect x="1033.0" y="628.1" width="351.5" height="191.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1051.0" y="664.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Chan et al.: SCLC samples</text>
+<text x="1051.0" y="693.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">with ≥ 50 cancer cells;</text>
+<text x="1051.0" y="722.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">normal lungs with ≥ 200 cells</text>
+<text x="1051.0" y="765.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Tian et al.: patients</text>
+<text x="1051.0" y="794.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">with ≥ 30 cancer cells</text>
+<polyline points="1388.5,723.9 1403.5,723.9" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1420.5,723.9 1402.5,715.9 1402.5,731.9" fill="#4D4D4D"/>
+<rect x="1424.5" y="628.1" width="351.5" height="191.6" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1442.5" y="679.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Chan et al.: 23 SCLC samples</text>
+<text x="1442.5" y="708.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(19 donors), 4 normal lungs</text>
+<text x="1442.5" y="751.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Tian et al.: 9 patients</text>
+<text x="1442.5" y="780.3" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">with adjacent lung</text>
+<rect x="24.0" y="853.7" width="1752.0" height="150.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="48.0" y="907.7" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>For mixing: linear scale, 2</tspan><tspan font-style="italic" font-size="20" dy="-6.7">y</tspan><tspan dy="6.7"> (arrays) or 2</tspan><tspan font-style="italic" font-size="20" dy="-6.7">y</tspan><tspan dy="6.7"> − 1 (RNA-seq and CPM), where </tspan><tspan font-style="italic">y</tspan><tspan> is the log2 value</tspan></text>
+<text x="48.0" y="963.7" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>For detection models: 16,426 genes measured in all three development cohorts, as within-sample rank-normal scores</tspan></text>
+</svg>

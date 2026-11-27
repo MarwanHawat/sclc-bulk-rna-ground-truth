@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+raw/
+work/
+*.h5ad
+*.CEL
+*.CEL.gz

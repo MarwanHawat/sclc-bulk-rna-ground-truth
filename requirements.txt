@@ -1,0 +1,8 @@
+# Python packages imported by the notebook (Google Colab provides most of them; versions of a run are printed by Cell Q03)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+h5py
+inmoose

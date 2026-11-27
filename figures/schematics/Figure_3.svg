@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1090" viewBox="0 0 1800 1090">
+<rect x="0" y="0" width="1800" height="1090" fill="#FFFFFF"/>
+<rect x="30.0" y="24.0" width="1740.0" height="416.0" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="60.0" y="76.0" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#1A1A1A" text-anchor="start">A. Build a sample of known composition</text>
+<rect x="60.0" y="104.0" width="460.0" height="306.0" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<rect x="135.0" y="124.0" width="90.0" height="176.0" rx="0" ry="0" fill="#D55E00"/>
+<rect x="355.0" y="124.0" width="90.0" height="176.0" rx="0" ry="0" fill="#009E73"/>
+<text x="135.1" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>Tumor </tspan><tspan font-style="italic">T</tspan></text>
+<text x="315.3" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>Adjacent lung </tspan><tspan font-style="italic">N</tspan></text>
+<text x="400.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">(same patient)</text>
+<polyline points="528.0,212.0 578.0,212.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="595.0,212.0 577.0,204.0 577.0,220.0" fill="#4D4D4D"/>
+<rect x="605.0" y="124.0" width="90.0" height="65.0" rx="0" ry="0" fill="#009E73"/>
+<rect x="605.0" y="191.0" width="90.0" height="109.0" rx="0" ry="0" fill="#D55E00"/>
+<text x="711.0" y="164.6" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">λ</tspan></text>
+<text x="711.0" y="252.6" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan>1 − </tspan><tspan font-style="italic">λ</tspan></text>
+<text x="583.4" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>Mixture </tspan><tspan font-style="italic">M</tspan><tspan>(</tspan><tspan font-style="italic">λ</tspan><tspan>)</tspan></text>
+<rect x="880.0" y="112.0" width="860.0" height="136.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="904.0" y="162.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">M</tspan><tspan>(</tspan><tspan font-style="italic">λ</tspan><tspan>) = (1 − </tspan><tspan font-style="italic">λ</tspan><tspan>)</tspan><tspan font-style="italic">T</tspan><tspan> + </tspan><tspan font-style="italic">λ</tspan><tspan font-style="italic">N</tspan><tspan>, in linear units</tspan></text>
+<text x="904.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>2</tspan><tspan font-style="italic" font-size="20" dy="-6.7">y</tspan><tspan dy="6.7"> for arrays; 2</tspan><tspan font-style="italic" font-size="20" dy="-6.7">y</tspan><tspan dy="6.7"> − 1 for RNA-seq and CPM; then back to log2</tspan></text>
+<rect x="880.0" y="278.0" width="860.0" height="136.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="904.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan>Tumor RNA fraction: </tspan><tspan font-style="italic">τ</tspan><tspan> = (1 − </tspan><tspan font-style="italic">λ</tspan><tspan>)(1 − </tspan><tspan font-style="italic">f</tspan><tspan font-size="20" dy="7.8">0</tspan><tspan dy="-7.8">)</tspan></text>
+<text x="904.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">f</tspan><tspan font-size="20" dy="6.7">0</tspan><tspan dy="-6.7"> = lung fraction already in the measured tumor</tspan></text>
+<polyline points="110.0,444.0 110.0,473.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="110.0,490.0 118.0,472.0 102.0,472.0" fill="#4D4D4D"/>
+<rect x="30.0" y="490.0" width="1740.0" height="270.0" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="60.0" y="542.0" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#1A1A1A" xml:space="preserve"><tspan font-weight="bold">B. Estimate the lung RNA fraction </tspan><tspan font-style="italic">f</tspan><tspan font-weight="bold"> of a single sample</tspan></text>
+<rect x="60.0" y="574.0" width="430.0" height="160.0" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="80.0" y="629.5" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" text-anchor="start">50 lung markers</text>
+<text x="80.0" y="660.5" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" text-anchor="start">(high in lung, low in tumors),</text>
+<text x="80.0" y="691.5" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" text-anchor="start">chosen without the test patient</text>
+<rect x="560.0" y="574.0" width="730.0" height="160.0" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="661.2" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan>For each marker </tspan><tspan font-style="italic">g</tspan><tspan>:  (</tspan><tspan font-style="italic">B</tspan><tspan font-style="italic" font-size="20" dy="7.8">g</tspan><tspan dy="-7.8"> − </tspan><tspan font-style="italic">T</tspan><tspan font-size="20" dy="7.8">0,</tspan><tspan font-style="italic" font-size="20">g</tspan><tspan dy="-7.8">) / (</tspan><tspan font-style="italic">N</tspan><tspan font-style="italic" font-size="20" dy="7.8">g</tspan><tspan dy="-7.8"> − </tspan><tspan font-style="italic">T</tspan><tspan font-size="20" dy="7.8">0,</tspan><tspan font-style="italic" font-size="20">g</tspan><tspan dy="-7.8">)</tspan></text>
+<text x="695.1" y="674.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">B</tspan><tspan font-style="italic" font-size="20" dy="6.7">g</tspan><tspan dy="-6.7">: value in the sample;  </tspan><tspan font-style="italic">N</tspan><tspan font-style="italic" font-size="20" dy="6.7">g</tspan><tspan dy="-6.7">: mean of lungs</tspan></text>
+<text x="703.0" y="714.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">T</tspan><tspan font-size="20" dy="6.7">0,</tspan><tspan font-style="italic" font-size="20">g</tspan><tspan dy="-6.7">: 5th percentile of tumors (tumor floor)</tspan></text>
+<rect x="1360.0" y="574.0" width="380.0" height="160.0" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="1453.1" y="646.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">f</tspan><tspan> = median over</tspan></text>
+<text x="1550.0" y="688.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" text-anchor="middle">the 50 markers</text>
+<polyline points="498.0,654.0 535.0,654.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="552.0,654.0 534.0,646.0 534.0,662.0" fill="#4D4D4D"/>
+<polyline points="1298.0,654.0 1335.0,654.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1352.0,654.0 1334.0,646.0 1334.0,662.0" fill="#4D4D4D"/>
+<polyline points="110.0,764.0 110.0,793.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="110.0,810.0 118.0,792.0 102.0,792.0" fill="#4D4D4D"/>
+<rect x="30.0" y="810.0" width="1740.0" height="256.0" rx="12" ry="12" fill="#FFFFFF" stroke="#4D4D4D" stroke-width="2"/>
+<text x="60.0" y="862.0" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#1A1A1A" text-anchor="start">C. Remove the lung part before scoring</text>
+<rect x="60.0" y="886.0" width="1060.0" height="160.0" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="426.6" y="936.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>For each NE signature gene </tspan><tspan font-style="italic">g</tspan><tspan>:</tspan></text>
+<text x="378.8" y="984.0" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#1A1A1A" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan font-style="italic" font-size="20" dy="7.8">g</tspan><tspan dy="-7.8"> = max(0, (</tspan><tspan font-style="italic">B</tspan><tspan font-style="italic" font-size="20" dy="7.8">g</tspan><tspan dy="-7.8"> − </tspan><tspan font-style="italic">f</tspan><tspan> </tspan><tspan font-style="italic">N</tspan><tspan font-size="20" dy="7.8">NE,</tspan><tspan font-style="italic" font-size="20">g</tspan><tspan dy="-7.8">) / (1 − </tspan><tspan font-style="italic">f</tspan><tspan>))</tspan></text>
+<rect x="1190.0" y="886.0" width="550.0" height="160.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1292.9" y="930.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>NE score of the corrected profile</tspan></text>
+<text x="1359.7" y="968.0" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1A1A1A" xml:space="preserve"><tspan>NE-high if score ≥ 0</tspan></text>
+<text x="1374.2" y="1004.0" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" xml:space="preserve"><tspan>no score if </tspan><tspan font-style="italic">f</tspan><tspan> &gt; 0.90</tspan></text>
+<polyline points="1126.0,966.0 1167.0,966.0" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1184.0,966.0 1166.0,958.0 1166.0,974.0" fill="#4D4D4D"/>
+</svg>

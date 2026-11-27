@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="700" viewBox="0 0 1800 700">
+<rect x="0" y="0" width="1800" height="700" fill="#FFFFFF"/>
+<rect x="24.0" y="28.0" width="310.4" height="378.6" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="50.0" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">1. Data preparation</text>
+<text x="50.0" y="118.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Six public</text>
+<text x="50.0" y="147.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">expression datasets</text>
+<text x="50.0" y="186.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Development: GSE149507,</text>
+<text x="50.0" y="215.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">GSE60052, GSE43346</text>
+<text x="50.0" y="254.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Validation: George et al.,</text>
+<text x="50.0" y="283.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Chan et al., Tian et al.</text>
+<text x="50.0" y="322.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">One log2 value per</text>
+<text x="50.0" y="351.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">gene and sample</text>
+<text x="179.2" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Section 2.2 · Figure 2</text>
+<polyline points="340.4,217.3 361.4,217.3" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="378.4,217.3 360.4,209.3 360.4,225.3" fill="#4D4D4D"/>
+<rect x="384.4" y="28.0" width="310.4" height="378.6" rx="12" ry="12" fill="#E5F4EE" stroke="#009E73" stroke-width="2"/>
+<text x="410.4" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">2. Samples of</text>
+<text x="410.4" y="107.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">known composition</text>
+<text x="410.4" y="152.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Tumor mixed with the</text>
+<text x="410.4" y="181.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">patient's own adjacent</text>
+<text x="410.4" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">lung in known proportions</text>
+<text x="410.4" y="249.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Cancer-cell-only</text>
+<text x="410.4" y="278.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">profiles as exact truth</text>
+<text x="539.6" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Section 2.3 · Figure 3A</text>
+<polyline points="700.8,217.3 721.8,217.3" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="738.8,217.3 720.8,209.3 720.8,225.3" fill="#4D4D4D"/>
+<rect x="744.8" y="28.0" width="310.4" height="378.6" rx="12" ry="12" fill="#E5EFF8" stroke="#0072B2" stroke-width="2"/>
+<text x="770.8" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">3. Lung RNA fraction</text>
+<text x="770.8" y="118.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Estimated in each sample</text>
+<text x="770.8" y="147.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">from 50 lung markers</text>
+<text x="770.8" y="176.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">chosen in other patients</text>
+<text x="770.8" y="215.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Lung part removed</text>
+<text x="770.8" y="244.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">before scoring</text>
+<text x="900.0" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Sections 2.4–2.5 · Figure 3B,C</text>
+<polyline points="1061.2,217.3 1082.2,217.3" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1099.2,217.3 1081.2,209.3 1081.2,225.3" fill="#4D4D4D"/>
+<rect x="1105.2" y="28.0" width="310.4" height="378.6" rx="12" ry="12" fill="#FCF4E3" stroke="#E69F00" stroke-width="2"/>
+<text x="1131.2" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">4. Readouts</text>
+<text x="1131.2" y="118.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">NE subtype call</text>
+<text x="1131.2" y="157.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Therapy-target</text>
+<text x="1131.2" y="186.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">and YAP1 RNA</text>
+<text x="1131.2" y="225.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Tumor detection by</text>
+<text x="1131.2" y="254.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">10 AI models: AUC</text>
+<text x="1131.2" y="283.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">and limit of detection</text>
+<text x="1260.4" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Sections 2.5–2.7 · Figure 4</text>
+<polyline points="1421.6,217.3 1442.6,217.3" fill="none" stroke="#4D4D4D" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1459.6,217.3 1441.6,209.3 1441.6,225.3" fill="#4D4D4D"/>
+<rect x="1465.6" y="28.0" width="310.4" height="378.6" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="1491.6" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">5. Validation</text>
+<text x="1491.6" y="118.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Unseen bulk</text>
+<text x="1491.6" y="147.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">cohort (81 tumors)</text>
+<text x="1491.6" y="186.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">CD8 immunostaining</text>
+<text x="1491.6" y="215.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">(9 patients)</text>
+<text x="1491.6" y="254.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Single-cell pseudo-bulk</text>
+<text x="1491.6" y="283.8" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">profiles (2 datasets)</text>
+<text x="1620.8" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Sections 2.8–2.10</text>
+<rect x="24.0" y="486.6" width="1752.0" height="150.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
+<text x="46.0" y="549.6" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">6. Pre-specified tests</text>
+<text x="46.0" y="588.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Every finding was tested against a pass/fail criterion fixed in code before its stage ran: 61 tests; 40 supported, 20 not supported, 1 inconclusive</text>
+<text x="900.0" y="676.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Section 2.11 · Table 2</text>
+</svg>
