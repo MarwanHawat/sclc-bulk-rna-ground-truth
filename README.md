@@ -44,12 +44,12 @@ The random seed is fixed (20261111). Cell Q03 prints the software versions of th
 | E | Validation: immunostaining, unseen bulk cohort, single-cell exact mixtures |
 | F | Sensitivity analyses and single-cell replication |
 | P | Post hoc confidence intervals and confusion-matrix counts |
-| RV | Revision-stage checks with their own pre-specified rules (paired NE evaluation, detection with specificity, threshold and cross-diluent tests, comparison with ESTIMATE, physically mixed RNA from MAQC, estimator by NE subtype) |
+| RV | Stage 8, additional checks with their own pre-specified rules (paired NE evaluation, detection with specificity, threshold and cross-diluent tests, comparison with ESTIMATE, physically mixed RNA from MAQC, estimator by NE subtype, comparison with BayesPrism via InstaPrism, limits of detection on a 1% grid, RNA-to-cell conversion) |
 | G | Figures 5 to 9, Figures S1 to S4 and the tables of the paper |
 | Q | Calibration of the frozen model, seed variance, software versions |
 
 Each pre-specified test has a numeric pass/fail criterion written into the code before its stage ran. All tests are reported,
-including those that were not supported.
+including those that were not supported. Cell RV10 installs R and the InstaPrism package (pinned commit) on its first run.
 
 ## Data sources (all public)
 

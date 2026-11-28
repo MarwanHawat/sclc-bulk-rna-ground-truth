@@ -59,6 +59,6 @@
 <rect x="24.0" y="486.6" width="1752.0" height="150.0" rx="12" ry="12" fill="#F2F2F2" stroke="#4D4D4D" stroke-width="2"/>
 <text x="46.0" y="549.6" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1A1A1A" text-anchor="start">6. Pre-specified tests</text>
 <text x="46.0" y="588.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Every finding was tested against a pass/fail criterion fixed in code before its stage ran: 61 tests; 40 supported, 20 not supported, 1 inconclusive</text>
-<text x="46.0" y="619.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">A revision stage added 7 further tests (5 supported, 2 not supported), reported separately</text>
+<text x="46.0" y="619.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start">Stage 8, additional checks: 10 further tests (5 supported, 2 not supported, 3 inconclusive), reported separately</text>
 <text x="900.0" y="676.6" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#4D4D4D" text-anchor="middle">Section 2.11 · Table 2</text>
 </svg>
