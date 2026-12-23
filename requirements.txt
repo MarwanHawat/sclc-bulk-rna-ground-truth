@@ -1,8 +1,16 @@
-# Python packages imported by the notebook (Google Colab provides most of them; versions of a run are printed by Cell Q03)
-numpy
-pandas
-scipy
-scikit-learn
-matplotlib
-h5py
-inmoose
+# Main session of the notebook (versions of the run of 22 December 2026, Python 3.13; Google Colab provides these packages)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+h5py==3.14.0
+# Optional: cross-check of the ComBat implementation in cell B09
+# inmoose
+#
+# Cell R2-12a (single-cell data of GSE299684) runs in its own environment, which the cell creates with fixed versions:
+# numpy==2.4.6 pandas==3.1.2 scipy==1.16.3 scikit-learn==1.6.1 matplotlib==3.10.0 h5py==3.14.0 scanpy==1.12.6
+# infercnvpy==0.7.0 scrublet==0.2.3 anndata==0.14.0 igraph==1.0.0 leidenalg==0.12.0 umap-learn==0.5.12 numba==0.64.0
+# pynndescent==0.8.0 pyarrow==23.0.1
+#
+# R packages, installed by the cells that need them: tidyestimate (cell RV06) and InstaPrism 0.1.6, commit 7d3b57c (cell RV10)

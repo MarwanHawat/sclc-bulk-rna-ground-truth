@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "Please cite the paper. Until it is published, please cite the preprint given below."
+title: "Normal-tissue RNA confounds bulk transcriptomic readouts in small cell lung cancer: analysis notebook"
+type: software
+authors:
+  - family-names: Alhawat
+    given-names: Marwan
+  - family-names: Merheb
+    given-names: "Hiba S."
+  - family-names: Hamawy
+    given-names: Lara
+  - family-names: Zakaria
+    given-names: Firas
+  - family-names: Hage-Diab
+    given-names: Ali
+  - family-names: Diab
+    given-names: Ahmad
+repository-code: "https://github.com/MarwanHawat/sclc-bulk-rna-ground-truth"
+date-released: 2026-12-23
+version: "R1"
+keywords:
+  - small cell lung cancer
+  - tumor purity
+  - neuroendocrine subtype
+  - deconvolution
+  - limit of detection
+preferred-citation:
+  type: article
+  title: "Normal-Tissue RNA Confounds Bulk Transcriptomic Readouts in Small Cell Lung Cancer: A Known-Composition Study"
+  authors:
+    - family-names: Alhawat
+      given-names: Marwan
+    - family-names: Merheb
+      given-names: "Hiba S."
+    - family-names: Hamawy
+      given-names: Lara
+    - family-names: Zakaria
+      given-names: Firas
+    - family-names: Hage-Diab
+      given-names: Ali
+    - family-names: Diab
+      given-names: Ahmad
+  journal: Preprints
+  year: 2026
+  month: 12
+  doi: 10.20944/preprints202612.0567.v1
+  url: "https://doi.org/10.20944/preprints202612.0567.v1"
+  notes: "Preprint of the first version, not peer reviewed"
