@@ -37,7 +37,7 @@ The study used 61 tests with criteria written into the code before each stage ra
 | `requirements.txt` | Python packages, with the versions used in the run shown |
 | `CITATION.cff` | Citation details |
 
-The notebook starts with a list of its parts, the terms used, and a table that links the figures and the tables of results in the paper to their cells. The outputs come from one complete run on 22 December 2026. Afterward, only the explanatory text and the comments were edited.
+The notebook starts with a list of its parts, the terms used, and a table that links the figures and the tables of results in the paper to their cells. The outputs come from one complete run on 22 December 2026. Afterward, only the explanatory text and the comments were edited. Cell R2-16, which repeats the selection of the genes behind the 54-gene panel, was added later and run separately on 26 December 2026.
 
 ## Running the notebook
 
@@ -74,7 +74,7 @@ The methods (among them BayesPrism, InstaPrism and ESTIMATE) are credited with t
 
 ## Use of generative AI
 
-Generative AI tools (Claude, Anthropic; ChatGPT, OpenAI) were used to propose analysis designs, to draft and revise the analysis code and its documentation, and to draw the schematic figures, as declared in the paper. The authors directed the analyses, reviewed the code and its outputs, and take responsibility for them.
+Generative AI (Claude, Anthropic) was used to propose analysis designs, to draft and revise the analysis code and its documentation, and to draw the schematic figures, as declared in the paper. The authors directed the analyses, reviewed the code and its outputs, and take responsibility for them.
 
 ## Citation
 
