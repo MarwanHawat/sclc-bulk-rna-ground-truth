@@ -16,7 +16,7 @@ authors:
   - family-names: Diab
     given-names: Ahmad
 repository-code: "https://github.com/MarwanHawat/sclc-bulk-rna-ground-truth"
-date-released: 2026-12-26
+date-released: 2026-12-27
 version: "R1"
 keywords:
   - small cell lung cancer
